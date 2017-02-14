@@ -1,6 +1,6 @@
-# Every member can upload your three hand prototypes here
-# Our target platform is on computer, 
-# and target user are teenagers who have already been familiar with basic operation on game.
+## Every member can upload your three hand prototypes here
+Our target platform is on computer, 
+and target user are teenagers who have already been familiar with basic operation on game.
 
 Shu-Ping Chine:
 I have three prototype for each regular, blank, and error.
