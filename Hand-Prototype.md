@@ -11,4 +11,4 @@ I have three prototype for each regular, blank, and error.
 Haolin Han: Here are my UI prototypes for regular, blank and error.
 ![](https://1drv.ms/i/s!AtcECM93v3_wmi_2N7GYqKQ8FipA)
 ![](https://1drv.ms/i/s!AtcECM93v3_wmjGP8VRhpnTQIzdR)
-![](https://1drv.ms/i/s!AtcECM93v3_wmjAIYJJAyXcVq--W)
+![](https://1drv.ms/i/s!AtcECM93v3_wmjBdU9R-pfj7gEX2)
