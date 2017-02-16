@@ -9,6 +9,6 @@ I have three prototype for each regular, blank, and error.
 ![Error](https://scontent.fsnc1-1.fna.fbcdn.net/v/t34.0-12/16780662_1384729004881392_1217599223_n.jpg?oh=fb12f6afc7d35f6102b089bcbc25c66f&oe=58A4683A)
 
 Haolin Han: Here are my UI prototypes for regular, blank and error.
-![](https://1drv.ms/i/s!AtcECM93v3_wmi_2N7GYqKQ8FipA)
-![](https://1drv.ms/i/s!AtcECM93v3_wmjGP8VRhpnTQIzdR)
-![](https://1drv.ms/i/s!AtcECM93v3_wmjBdU9R-pfj7gEX2)
+![](https://scontent.fsnc1-1.fna.fbcdn.net/v/t1.0-9/r90/16806943_620263144831845_3929206855206427917_n.jpg?oh=ef3f0d5d5ec28c9a8a0f8d44506fb284&oe=594BA05B)
+![](https://scontent.fsnc1-1.fna.fbcdn.net/v/t1.0-9/r90/16649470_620263138165179_446500158893453848_n.jpg?oh=6aafa21fd9ed27e755e4cb1ce73c6eb3&oe=592D8794)
+![](https://scontent.fsnc1-1.fna.fbcdn.net/v/t1.0-9/r90/16649091_620263141498512_770605315846882862_n.jpg?oh=eef978806248e291343850d2438a1521&oe=59467383)
