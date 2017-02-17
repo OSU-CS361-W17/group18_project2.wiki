@@ -5,3 +5,5 @@ Target Platform: PC(in browser)-We choose pc as our game platform, which means o
 
 Our final choice for 3 designs are:
 Regular:![](https://scontent-sea1-1.xx.fbcdn.net/v/t31.0-8/16797526_1856097908007162_2095865508601521839_o.jpg?oh=7426f22c2529f7f2132c56ce86faa07d&oe=58FE87CA)
+Blank:![](https://scontent-sea1-1.xx.fbcdn.net/v/t31.0-8/16797192_1856101508006802_5428504444506043621_o.jpg?oh=d3f91fa359051fe786b27841a8fcdc05&oe=593BB255)
+Error:![](https://scontent-sea1-1.xx.fbcdn.net/v/t31.0-8/16797890_1856101511340135_8217810779866948709_o.jpg?oh=a4859f9cb26fc045ac90fbbb17c5ff86&oe=5947F44A)
