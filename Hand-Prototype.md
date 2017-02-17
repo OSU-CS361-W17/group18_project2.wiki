@@ -12,3 +12,6 @@ Haolin Han: Here are my UI prototypes for regular, blank and error.
 ![](https://scontent.fsnc1-1.fna.fbcdn.net/v/t1.0-9/r90/16806943_620263144831845_3929206855206427917_n.jpg?oh=ef3f0d5d5ec28c9a8a0f8d44506fb284&oe=594BA05B)
 ![](https://scontent.fsnc1-1.fna.fbcdn.net/v/t1.0-9/r90/16649470_620263138165179_446500158893453848_n.jpg?oh=6aafa21fd9ed27e755e4cb1ce73c6eb3&oe=592D8794)
 ![](https://scontent.fsnc1-1.fna.fbcdn.net/v/t1.0-9/r90/16649091_620263141498512_770605315846882862_n.jpg?oh=eef978806248e291343850d2438a1521&oe=59467383)
+
+Zijian Huang: These are my 3 design for UI prototypes.
+![](https://scontent-sea1-1.xx.fbcdn.net/v/t31.0-8/16716178_1856043581345928_4311163709919240956_o.jpg?oh=04d95d5cdfbe70f812cd684769313f1e&oe=5940DEB9)
